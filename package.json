@@ -1,0 +1,17 @@
+{
+  "name": "lurk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node serve.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/overpass": "^5.3.1",
+    "@fontsource/overpass-mono": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "mediabunny": "^1.66.8",
+    "onnxruntime-web": "^1.31.1"
+  }
+}
